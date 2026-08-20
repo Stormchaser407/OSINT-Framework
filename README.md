@@ -1,3 +1,9 @@
+> **Archive notice — 2026-08-19**
+>
+> Archived reference fork of lockfale/OSINT-Framework. One local notebook commit is preserved here; future vendor use should begin from current upstream.
+>
+> This repository is archived for estate cleanup, not deleted. Source and Git history remain preserved. Canonical lifecycle authority: `Stormchaser407/project-forge-registry/docs/GITHUB_ARCHIVE_BATCH_TWO_20260819.md`.
+
 # OSINT Framework
 
 http://osintframework.com
